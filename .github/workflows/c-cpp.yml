@@ -20,7 +20,9 @@ jobs:
         run: |
           ./student_app << 'EOF'
           1
-          Alice
           101
-          4
+          Alice
+          3.8
+          2
+          0
           EOF
