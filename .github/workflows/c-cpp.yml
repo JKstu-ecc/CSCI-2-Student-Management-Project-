@@ -18,7 +18,7 @@ jobs:
 
       - name: Run binary
         run: |
-                ./student_app << 'EOF'
+        ./student_app << 'EOF'
         1
         Alice
         101
