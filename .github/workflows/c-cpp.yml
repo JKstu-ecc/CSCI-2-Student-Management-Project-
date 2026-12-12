@@ -17,7 +17,8 @@ jobs:
         run: g++ -std=c++17 -Wall -Wextra *.cpp -o student_app
 
       - name: Run binary
-        run: ./student_app
+        run: |
+                ./student_app
         1
         Alice
         101
